@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "path": "style-paper-cut-theatre/display.woff2",
+      "kind": "font",
+      "source": {
+        "kind": "reuse",
+        "url": "https://fontsource.org/fonts/fraunces/about",
+        "author": "Fraunces Project Authors",
+        "license": "OFL-1.1",
+        "downloadUrl": "https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5.3.0/files/fraunces-latin-600-normal.woff2",
+        "sha256": "3a1de7711d147bad4422825045f87597fd77cca72e7c96d3b0a81735d00dda82",
+        "at": "2026-12-10T14:02:22.773Z"
+      }
+    },
+    {
+      "path": "style-paper-cut-theatre/OFL.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://fontsource.org/fonts/fraunces/about",
+        "author": "Fraunces Project Authors",
+        "license": "OFL-1.1",
+        "downloadUrl": "https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5.3.0/LICENSE",
+        "sha256": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e",
+        "at": "2026-12-10T14:02:22.798Z"
+      }
+    },
+    {
+      "path": "style-paper-cut-theatre/contact.ogg",
+      "kind": "audio",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/Audio/impactWood_light_002.ogg",
+        "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc",
+        "at": "2026-12-10T14:02:22.819Z"
+      }
+    },
+    {
+      "path": "style-paper-cut-theatre/CC0.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/impact-sounds",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/OmniTender-Systems/game-audio-assets/378269191f4219775f113d52dcf7ce7d5c810b5f/vendor/kenney/impact-sounds/License.txt",
+        "sha256": "b49aa9c56b04528b95913de13e506a0f7c5e807b9925db9bfef86af1f91120db",
+        "at": "2026-12-10T14:02:22.840Z"
+      }
+    },
+    {
+      "path": "style-paper-cut-theatre/tree.png",
+      "kind": "sprite",
+      "size": {
+        "w": 256,
+        "h": 352
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/sketch-town",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Sketch%20Town/Tiles/tree_single_S.png",
+        "sha256": "b832aa6e8093ed144a86e1131346244e9f7d4399f40d29bc05b61b5e7c4788ca",
+        "at": "2026-12-10T14:02:22.858Z"
+      }
+    },
+    {
+      "path": "style-paper-cut-theatre/grove.png",
+      "kind": "sprite",
+      "size": {
+        "w": 256,
+        "h": 352
+      },
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/sketch-town",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/2d/Sketch%20Town/Tiles/tree_multiple_S.png",
+        "sha256": "ae206830ad6c07d3263620cb3a2d3b2e75678661a1d48fc419fe2365b8b16936",
+        "at": "2026-12-10T14:02:22.879Z"
+      }
+    },
+    {
+      "path": "style-paper-cut-theatre/art-cc0.txt",
+      "kind": "reference",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/sketch-town",
+        "author": "Kenney Vleugels",
+        "license": "CC0-1.0",
+        "downloadUrl": "https://raw.githubusercontent.com/spdx/license-list-data/v3.26.0/text/CC0-1.0.txt",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "at": "2026-12-10T14:02:22.899Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+@font-face { font-family: "Fraunces"; src: url("../assets/style-paper-cut-theatre/display.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+:root {
+  --ga-pack: paper-cut-theatre;
+  --ga-sky: #dbbd93;
+  --ga-surface: #f7e6c3;
+  --ga-ink: #382d31;
+  --ga-accent: #a1432f;
+  --ga-on-accent: #fff0cc;
+  --ga-danger: #863c43;
+  --ga-success: #4f6555;
+  --ga-mid: #796e7a;
+  --ga-night: #26242e;
+  --ga-ground: #b78961;
+  --ga-font: "Fraunces", "Songti SC", "Noto Serif CJK SC", serif;
+  --ga-weight: 600;
+  --ga-type-small: 13px;
+  --ga-type-body: 16px;
+  --ga-type-label: 22px;
+  --ga-type-title: 36px;
+  --ga-type-display: 58px;
+  --ga-type-readable: max(var(--ga-type-body), 18px);
+  --ga-space-xs: 5px;
+  --ga-space-sm: 10px;
+  --ga-space-md: 16px;
+  --ga-space-lg: 26px;
+  --ga-space-xl: 40px;
+  --ga-radius-action: 3px;
+  --ga-radius-edge: 2px;
+  --ga-radius-icon: 50%;
+  --ga-type-fluid-title: clamp(var(--ga-type-label), 4vw, var(--ga-type-title));
+  --ga-type-fluid-display: clamp(var(--ga-type-title), 6vw, var(--ga-type-display));
+  --ga-type-ceremony: clamp(var(--ga-type-title), 10vw, var(--ga-type-display));
+  --ga-border: 1px;
+  --ga-shadow: 2px 3px 0 #382d3159;
+  --ga-ease: cubic-bezier(.22,.75,.27,1);
+  --ga-fast: 150ms;
+  --ga-action: 960ms;
+  --ga-idle: 3050ms;
+}

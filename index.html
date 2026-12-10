@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="汉字魔法小镇" />
+<meta name="mobile-web-app-capable" content="yes" />
+<title data-i18n="title">汉字魔法小镇</title>
+<link rel="stylesheet" href="style-pack/entry.css" data-ga-style>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="world" data-ga-art-stage>
+  <canvas id="stage" data-ga-world></canvas>
+  <div id="magic-dropzone" aria-hidden="true"></div>
+  <div id="hotspots"></div>
+  <div id="bubbles" data-ga-feedback></div>
+</div>
+
+<header id="hud" class="ga-hud band top" data-ga-hud>
+  <div class="hud-left">
+    <span class="hud-badge" id="hud-progress"></span>
+    <span class="hud-badge review-tag" id="hud-mode-badge" hidden></span>
+  </div>
+  <div class="hud-controls">
+    <div class="pill-group" id="level-tabs" role="tablist" aria-label="分级选择">
+      <button type="button" class="pill-btn active" data-level="1" data-i18n="level.1">初级 300</button>
+      <button type="button" class="pill-btn" data-level="2" data-i18n="level.2">中级 350</button>
+      <button type="button" class="pill-btn" data-level="3" data-i18n="level.3">高级 350</button>
+    </div>
+    <select id="theme-select" class="pill-select" aria-label="主题选择"></select>
+    <button type="button" class="pill-btn accent" id="btn-review">
+      <span data-i18n="ui.review">艾宾浩斯复习</span>
+      <span class="due-badge" id="due-count">0</span>
+    </button>
+    <button type="button" class="pill-btn" id="btn-dashboard" data-i18n="ui.dashboard">记忆曲线</button>
+    <button type="button" class="pill-btn" id="btn-pinyin" data-i18n="ui.pinyinOn">拼音:开</button>
+    <select id="voice-select" class="pill-select" aria-label="语音选择"></select>
+    <div class="speed-wrap">
+      <button type="button" class="pill-btn" id="btn-speed">语速 1.0x</button>
+      <div class="speed-popover" id="speed-popover" hidden>
+        <div class="speed-pop-head">
+          <span data-i18n="ui.speedLabel">朗读语速</span>
+          <strong id="speed-value">1.00x</strong>
+        </div>
+        <input id="speed-slider" type="range" min="0.75" max="1.8" step="0.05" value="1.0" aria-label="语速调节" />
+        <div class="speed-ticks">
+          <span>0.75x 慢</span>
+          <span>1.0x 标准</span>
+          <span>1.8x 快</span>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="pill-btn" id="btn-speak" data-i18n="ui.speak">🔊 听读音</button>
+    <button type="button" class="pill-btn" id="mute" aria-label="静音开关">🔊</button>
+  </div>
+</header>
+
+<footer class="band bottom">
+  <section data-ga-history-container hidden></section>
+  <div id="sticker-tray" aria-label="本局贴纸"></div>
+  <div id="hud-actions"></div>
+  <button class="ga-button" id="pause" type="button"></button>
+</footer>
+
+<div class="ga-toast" id="ceremony" aria-live="polite"></div>
+
+<!-- Ebbinghaus Memory Curve & 1,000-Character Atlas Modal -->
+<div id="ebbinghaus-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-card">
+    <div class="modal-header">
+      <h2 id="modal-title" data-i18n="modal.title">艾宾浩斯记忆曲线 &amp; 1000字图鉴</h2>
+      <button type="button" class="pill-btn" id="modal-close" data-i18n="modal.close">关闭</button>
+    </div>
+    <div class="modal-body">
+      <div class="stats-grid" id="eb-summary"></div>
+      <div class="section-block">
+        <div class="section-head">
+          <h3 data-i18n="modal.curveTitle">艾宾浩斯 8 阶段记忆分布</h3>
+          <div class="section-tools">
+            <button type="button" class="pill-btn accent" id="btn-start-review-modal" data-i18n="modal.startReview">立即复习到期汉字</button>
+            <button type="button" class="pill-btn" id="btn-sim-day" data-i18n="modal.simDay">模拟 +1 天</button>
+            <button type="button" class="pill-btn danger" id="btn-reset-eb" data-i18n="modal.reset">清空记录</button>
+          </div>
+        </div>
+        <div class="curve-bars" id="eb-curve-bars"></div>
+      </div>
+      <div class="section-block">
+        <div class="section-head">
+          <h3 data-i18n="modal.atlasTitle">1000 汉字分级点读图鉴（点击听读音）</h3>
+          <div class="section-tools">
+            <select id="atlas-level-filter" class="pill-select">
+              <option value="0">全部 1000 字</option>
+              <option value="1">初级 (300字)</option>
+              <option value="2">中级 (350字)</option>
+              <option value="3">高级 (350字)</option>
+            </select>
+            <input id="atlas-search" class="pill-input" type="search" placeholder="搜索汉字或拼音..." />
+          </div>
+        </div>
+        <div class="atlas-grid" id="atlas-grid"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="data/hanzi-1000.js"></script>
+<script src="ebbinghaus.js"></script>
+<script src="voice.js"></script>
+<script src="visuals.js"></script>
+<script src="ga-kernel.js"></script>
+<script src="rules.js"></script>
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
